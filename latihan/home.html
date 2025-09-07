@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kpop Store </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .portfolio-item:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s forwards;
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+            background-size: cover;
+            height: 50vh;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-6">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-gray-900">Websiteku</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="home.html" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Home </a>
+                        <a href="#about" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">About </a>
+                        <a href="#portfolio" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Service</a>
+                        <a href="#contact" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Product</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="bg-gray-200 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-controls="mobile-menu" aria-expanded="false" onclick="toggleMenu()">
+                        <span class="sr-only">AYOOOOO!!!! NONTON KONSER!!!!1</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile menu -->
+        <div class="md:hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#hero" class="text-gray-600 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#about" class="text-gray-600 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Portfolio</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <div class="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8 flex items-center justify-center min-h-screen">
+            <div class="text-center fade-in">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
+                    BLACKPINK IN YOUR AREAAAAA
+                </h1>
+                <p class="text-xl sm:text-2xl mb-8 max-w-3xl mx-auto">
+                    Blackpink favoritku
+                </p>
+                <a href="#portfolio" class="inline-block bg-white text-gray-900 py-3 px-8 rounded-lg font-semibold text-lg hover:bg-gray-200 transition duration-300">
+                    Explore Designs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 lg:items-center">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6">
+                        Blackpink adalah grup besutan yg entertaiment kakak dari babymonster.
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                       blackpink sekarang udah jadi crazy rich
+                    </p>
+                    <p class="text-lg text-gray-600">
+                       Membernya punya ciri khas masing- masing, setiap member juga sudah melakukan solo album.
+                    </p>
+                </div>
+                <div class="mt-10 lg:mt-0 fade-in">
+                    <img src="BLACKPINK.jpeg" alt="Minimalist living room with bamboo furniture, large glass wall showcasing verdant garden, wooden flooring, geometric rug, and ambient natural light filtering through sheer curtains" class="w-full rounded-lg shadow-lg"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-gray-50 parallax-bg" style="background-image: url('https://www.pinterest.com/pin/114138171801821862/');">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-12">
+                    AYO LIHAT DESIGNKU
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg portfolio-item fade-in">
+                    <img src="BABYMONSTER OT7 forever concept ipad backround.jpeg" alt="Luxurious bedroom with king-sized bed, canopy curtains, crystal chandelier, velvet pillows, walnut nightstands, and panoramic window overlooking mountain landscape" class="w-full h-48 object-cover rounded-t-lg"/>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Mountain Retreat Bedroom</h3>
+                        <p class="text-gray-600">A serene space blending luxury and nature for ultimate relaxation.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg portfolio-item fade-in">
+                    <img src="BLACKPINK  [IA].jpeg" alt="Contemporary kitchen with marble countertops, stainless steel appliances, open shelving, pendant lights, colorful tile backsplash, and breakfast island with bar stools" class="w-full h-48 object-cover rounded-t-lg"/>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Urban Gourmet Kitchen</h3>
+                        <p class="text-gray-600">Functional yet stylish, perfect for modern culinary enthusiasts.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg portfolio-item fade-in">
+                    <img src="Saja Boys.jpeg" alt="Outdoor patio with stone fireplace, comfortable seating, string lights, herb garden, water feature, and covered structure ideal for al fresco dining" class="w-full h-48 object-cover rounded-t-lg"/>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Villa Outdoor Oasis</h3>
+                        <p class="text-gray-600">Extend your living space outdoors with this tranquil design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6">
+                    Get
+                </h2>
+                <p class="text-lg text-gray-600 mb-8">
+                    Ready to bring your vision to life? Let's discuss your dream home design.
+                </p>
+                <form class="max-w-lg mx-auto bg-gray-50 p-8 rounded-lg shadow-lg">
+                    <div class="mb-4">
+                        <input type="text" placeholder="Your Name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"/>
+                    </div>
+                    <div class="mb-4">
+                        <input type="email" placeholder="Your Email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"/>
+                    </div>
+                    <div class="mb-6">
+                        <textarea placeholder="Tell us about your project" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-indigo-700 transition duration-300">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Fadillah Fitriani. All rights reserved.</p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="#" class="text-gray-400 hover:text-white">Privacy</a>
+                <a href="#" class="text-gray-400 hover:text-white">Terms</a>
+                <a href="#" class="text-gray-400 hover:text-white">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+</content>
+</create_file>

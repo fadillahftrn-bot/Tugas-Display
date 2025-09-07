@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Full Layar</title>
+<style>
+  /* Reset margin dan padding */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Body dan html full height */
+  html, body {
+    height: 100%;
+  }
+
+  /* Container full layar */
+  .container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* Viewport height */
+    border: 2px solid black; /* Border seperti di gambar */
+  }
+
+  /* Bar hitam atas */
+  .top-bar {
+    background-color: black;
+    height: 10%;
+  }
+
+  /* Bagian blue */
+  .blue-section {
+    background-color: #7ba9d9;
+    height: 20%;
+  }
+
+  /* Bagian tengah yang terdiri dari 3 kolom */
+  .middle-section {
+    display: flex;
+    height: 60%;
+  }
+
+  /* Kolom samping abu-abu */
+  .side-column {
+    background-color: gray;
+    width: 20%;
+  }
+
+  /* Bagian tengah putih */
+  .center-column {
+    background-color: #f7f6e4;
+    width: 60%;
+  }
+
+  /* Bar hitam bawah */
+  .bottom-bar {
+    background-color: black;
+    height: 10%;
+  }
+
+
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar"></div>
+    <div class="blue-section"></div>
+    <div class="middle-section">
+      <div class="side-column"></div>
+      <div class="center-column"></div>
+      <div class="side-column"></div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>

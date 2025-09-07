@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Colorful Layout</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  /* Header style */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a09aa9;
+    padding: 10px 20px;
+    color: white;
+  }
+  /* Logo */
+  .logo {
+    font-style: italic;
+    font-weight: bold;
+  }
+  /* Navigation */
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+  }
+
+  /* Large beige section */
+  .beige-section {
+    background: #fff2ce;
+    height: 250px;
+  }
+
+  /* Four colored blocks container */
+  .color-container {
+    display: flex;
+    height: 150px;
+  }
+
+  /* Individual colored blocks */
+  .color-yellow {
+    background: yellow;
+    flex: 1;
+  }
+  .color-brown {
+    background: #b18300;
+    flex: 1;
+  }
+  .color-blue {
+    background: #2f6db6;
+    flex: 1;
+  }
+  .color-green {
+    background: #4c6a2f;
+    flex: 1;
+  }
+
+  /* Large blue section */
+  .blue-section {
+    background: #bdd4e8;
+    height: 300px;
+  }
+
+  /* Thin horizontal strip at bottom */
+  .bottom-strip {
+    background: #7f7a9b;
+    height: 15px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Fadillah Fitriani</div>
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Profil</a>
+    <a href="#">Kontak</a>
+  </nav>
+</header>
+
+<div class="beige-section"><h1><center>MALAYU REGENCY HOUSE</center></h1>
+<h2> <center><img src="rumah 1.jpg" width = "200" height="200"></center></h2></div>
+<h3>Rumah ini dilengkapi dengan fitur AC, Kolam Renang dan Garasi Mobil</h3>
+
+
+<div class="color-container">
+  <div class="color-yellow">
+    <center><img src="rumah 1.jpg" width="200"  height="150"><p>Harga: Rp.154.000.000</p></center>
+  </div>
+  <div class="color-brown">
+    <center><img src="rumah 2.jpg" width="200"  height="150"></center>
+  </div>
+  <div class="color-blue">
+    <center><img src="rumah 3.jpg" width="200"  height="150"></center>
+  </div>
+  <div class="color-green">
+    <center><img src="rumah 1.jpg" width="200"  height="150"></center>
+  </div>
+</div>
+
+<div class="blue-section"></div>
+
+<div class="bottom-strip"></div>
+
+</body>
+</html>

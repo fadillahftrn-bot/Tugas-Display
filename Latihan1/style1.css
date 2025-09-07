@@ -1,0 +1,124 @@
+ * {
+      box-sizing: border-box;
+    }
+    header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a09aa9;
+    padding: 10px 20px;
+    color: white;
+  }
+  body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      margin: 20px;
+      color: #333;
+    }
+    h2 {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .container {
+      display: flex;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .left-panel, .right-panel {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      flex: 1;
+    }
+    .left-panel {
+      max-width: 300px;
+    }
+    .profile-img-wrapper {
+      position: relative;
+      width: 100%;
+      padding-top: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #e7d4cc;
+    }
+    .profile-img-wrapper img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+      top: 0;
+      left: 0;
+    }
+    .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(200, 200, 200, 0.7);
+      border: none;
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    button.upload-photo {
+      background: #f3f4f6;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      padding: 12px;
+      margin-top: 15px;
+      width: 100%;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      font-size: 14px;
+      color: #404040;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 400;
+      color: #333;
+      resize: vertical;
+    }
+    select {
+      appearance: none;
+      background: url('data:image/svg+xml;charset=US-ASCII,<svg fill="%23999" height="10" viewBox="0 0 24 24" width="10" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>') no-repeat right 10px center / 10px 10px;
+      background-color: transparent;
+    }
+    button.change-password {
+      margin-top: 20px;
+      width: 100%;
+      background-color: #e2e8f0;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .form-row {
+      display: flex;
+      gap: 16px;
+      margin-top: 15px;
+    }
+    .form-row > div {
+      flex: 1;
+    }
+    textarea {
+      height: 100px;
+    }

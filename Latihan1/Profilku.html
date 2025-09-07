@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Colorful Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">Fadillah Fitriani</div>
+  <nav>
+    <a href="Tugas 4 Website store.html">Beranda</a>
+    <a href="Profilku.html">Profil</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="Tugas 4 Website store.html">Kembali</a>
+  </nav>
+</header>
+<div class="container">
+      <link rel="stylesheet" href="style1.css" />
+  <!-- Left Panel -->
+  <div class="left-panel">
+    <h2>Fresh Graduate</h2>
+    <div class="profile-img-wrapper">
+      <img src="pas photo 1.jpg" alt="profile" />
+      <button class="close-btn" aria-label="Close">&times;</button>
+    </div>
+
+    <button class="upload-photo" type="button">Upload Photo</button>
+
+    <label for="old-password">Old Password</label>
+    <input id="old-password" type="password" value="********" />
+
+    <label for="new-password">New Password</label>
+    <input id="new-password" type="password" value="xxxxxxxxx"/>
+
+    <button class="change-password" type="button">Change Password</button>
+  </div>
+
+  <!-- Right Panel -->
+  <div class="right-panel">
+    <h2>Profile Information</h2>
+    <form>
+      <div class="form-row">
+        <div>
+          <label for="username">Username</label>
+          <input id="username" type="text" value="fadillah2511" />
+        </div>
+        <div>
+          <label for="first-name">First Name</label>
+          <input id="first-name" type="text" value="Fadillah" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label for="nickname">Nickname</label>
+          <input id="nickname" type="text" value="Dilla" />
+        </div>
+        <div>
+          <label for="role">Role</label>
+          <select id="role">
+            <option value="subscriber" selected>Mahasiswa</option>
+            <option value="admin">Programmer</option>
+            <option value="editor">Admin</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label for="last-name">Last Name</label>
+          <input id="last-name" type="text" value="Fitriani" />
+        </div>
+        <div>
+          <label for="display-name">Display Name Publicly as</label>
+          <input id="display-name" type="text" value="Dilla" />
+        </div>
+      </div>
+
+      <h3>Contact Info</h3>
+      <div class="form-row">
+        <div>
+          <label for="email">Email (required)</label>
+          <input id="email" type="email" value="fadillahftrn@gmail.com" />
+        </div>
+        <div>
+          <label for="whatsapp">WhatsApp</label>
+          <input id="whatsapp" type="text" value="087830617650" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label for="website">Website</label>
+          <input id="website" type="text" value="Dilla.io" />
+        </div>
+        <div>
+          <label for="telegram">Telegram</label>
+          <input id="telegram" type="text" value="Dila imut" />
+        </div>
+      </div>
+
+      <h3>About the User</h3>
+      <label for="biographical-info">Biographical Info</label>
+      <textarea id="biographical-info" rows="4" placeholder="Biographical Info">Saya adalah lulusan baru dari teknik informatika.</textarea>
+    </form>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full Layar</title>
+  <style>
+    /* Reset margin dan padding */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Set tinggi dan lebar body dan html 100% */
+    html, body {
+      height: 100%;
+      width: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Container utama full layar */
+    .container {
+      height: 100vh; /* viewport height */
+      width: 100vw;  /* viewport width */
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Navbar atas */
+    .navbar {
+      background-color: #bec6d1; /* warna biru abu */
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 20px;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Bagian kuning, coklat, biru, hijau side by side */
+    .color-row {
+      display: flex;
+      flex: 1 0 auto;
+    }
+
+    .color-box {
+      flex: 1; /* bagi rata */
+      height: 150px;
+    }
+
+    .yellow {
+      background-color: yellow;
+    }
+
+    .brown {
+      background-color: #ad7a00;
+    }
+
+    .blue {
+      background-color: #3b75af;
+    }
+
+    .green {
+      background-color: #667933;
+    }
+
+    /* Bagian biru muda di bawah */
+    .bottom-section {
+      background-color: #b7c9e5;
+      flex: 1 0 auto;
+    }
+
+    /* Footer atau garis bawah */
+    .footer {
+      background-color: #9da4b0;
+      height: 10px;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">RafliM</div>
+      <div class="menu">
+        <span>Beranda</span>
+        <span style="margin-left:20px;">Profil</span>
+        <span style="margin-left:20px;">Kontak</span>
+      </div>
+    </div>
+
+    <div class="color-row">
+      <div class="color-box yellow"></div>
+      <div class="color-box brown"></div>
+      <div class="color-box blue"></div>
+      <div class="color-box green"></div>
+    </div>
+
+    <div class="bottom-section"></div>
+
+    <div class="footer"></div>
+  </div>
+</body>
+</html>

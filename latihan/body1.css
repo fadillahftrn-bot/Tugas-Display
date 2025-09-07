@@ -1,0 +1,28 @@
+ .container {
+    width: 300px;
+    height: 450px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+  }
+  .header {
+    height: 100px;
+    background-color: #7BA7D9; /* biru muda */
+  }
+  .content-container {
+    flex: 1;
+    display: flex;
+    background-color: #F6F5E7; /* kuning muda */
+  }
+  .side-bar {
+    width: 50px;
+    background-color: #7A7A7A; /* abu-abu */
+  }
+  .main-content {
+    flex: 1;
+    background-color: #F6F5E7; /* kuning muda */
+  }
+  .footer {
+    height: 25px;
+    background-color: black;
+  }
